@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "axy": {
+      "type": "http",
+      "url": "https://mcp.axy-app.com/mcp"
+    }
+  }
+}

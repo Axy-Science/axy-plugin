@@ -1,0 +1,12 @@
+{
+  "name": "axy-science",
+  "description": "The Axy plugin: skills and the Axy connector for your AI assistant.",
+  "owner": { "name": "Axy, Inc.", "email": "info@axy-app.com" },
+  "plugins": [
+    {
+      "name": "axy",
+      "source": "./",
+      "description": "Work with your Axy knowledge graphs from your AI assistant."
+    }
+  ]
+}

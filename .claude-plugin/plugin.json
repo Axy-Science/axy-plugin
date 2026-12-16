@@ -1,0 +1,14 @@
+{
+  "name": "axy",
+  "displayName": "Axy",
+  "version": "0.1.0",
+  "description": "Work with your Axy knowledge graphs from your AI assistant: turn a paper into a draft and set up a graph.",
+  "author": { "name": "Axy, Inc." },
+  "homepage": "https://axy-app.com/guides/",
+  "repository": "https://github.com/Axy-Science/axy-plugin",
+  "license": "MIT",
+  "keywords": ["axy", "knowledge-graph", "research", "papers"],
+  "supportUrl": "https://axy-app.com/guides/",
+  "privacyPolicyUrl": "https://axy-app.com/privacy/",
+  "termsOfServiceUrl": "https://axy-app.com/terms/"
+}
